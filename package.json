@@ -5,7 +5,7 @@
     "start": "govuk-prototype-kit start"
   },
   "dependencies": {
-    "express-openid-connect": "^2.20.0",
+    "express-openid-connect": "^3.4.0",
     "govuk-frontend": "^6.6.0",
     "govuk-prototype-kit": "^13.20.6",
     "jsonwebtoken": "9.0.2"
