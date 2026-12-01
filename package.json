@@ -8,6 +8,6 @@
     "express-openid-connect": "^2.20.0",
     "govuk-frontend": "^6.6.0",
     "govuk-prototype-kit": "^13.20.6",
-    "jsonwebtoken": "9.0.2"
+    "jsonwebtoken": "^9.0.2"
   }
 }
